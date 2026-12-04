@@ -84,7 +84,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: International-Data-Spaces-Association/IDSA-Rulebook
-          ref: 2026-4  # release tag; update with each Knowledge Base release
+          ref: 2026-4-errata1  # release tag; update with each Knowledge Base release
           path: _sources/rulebook
           token: ${{ secrets.SOURCE_REPOS_PAT }}
 
