@@ -7,14 +7,15 @@ The IDSA Knowledge Base serves as a comprehensive documentation of information a
 This release 2026-4 includes:
 
 * Manifesto of International Data Spaces
-* IDSA Rulebook 2026-4 release (see [release notes](https://github.com/International-Data-Spaces-Association/IDSA-Rulebook/releases/tag/2026-4))
+* IDSA Rulebook 2026-4-errata1 release (see release notes for [2026-4](https://github.com/International-Data-Spaces-Association/IDSA-Rulebook/releases/tag/2026-4) and [2026-4-errata1](https://github.com/International-Data-Spaces-Association/IDSA-Rulebook/releases/tag/2026-4-errata1))
 * IDS Reference Architecture Model (IDS-RAM) 2026-4 release (see [release notes](https://github.com/International-Data-Spaces-Association/IDS-RAM/releases/tag/2026-4))
-* Glossary 2026-1 Release Candidate
+* Glossary 2026-4 release (see [release notes](https://github.com/International-Data-Spaces-Association/Glossary/releases/tag/2026-4))
 
 New in this release:
 
 * **IDSA Rulebook:** a new overview page on the purpose and audience of the Rulebook and its relationship to other IDSA documents, plus link fixes and editorial corrections
 * **IDS-RAM:** new illustrations for the Data Space Governance Authority (DSGA) and catalog chapters, explicit links from the architectural principles to the related capability articles and editorial changes
+* **Glossary:** first regular release, aligned with ISO/IEC 20151-1 and the Dataspace Protocol (DSP) 2025-1-err2, with new terms (environment, trust anchor, assurance), updated definitions of data space and trust, linked sources and one template for all entries
 * **Downloads:** the IDSA Rulebook and the IDS-RAM are now available as PDF files
 
 ## What you will find in the IDSA Knowledge Base
