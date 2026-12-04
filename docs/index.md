@@ -2,19 +2,20 @@
 
 The IDSA Knowledge Base serves as a comprehensive documentation of information and resources developed by the IDSA Working Groups. This Knowledge Base brings together a collection of approved and published deliverables, offering valuable insights and guidance for the general public. While the Working Groups are continually refining and updating their materials, the Knowledge Base features only the approved versions that have undergone review and approval. As a result, the documents included may not always reflect the most current status of ongoing drafts, but they represent the authoritative and officially released content.
 
-## Version 2026-3
+## Version 2026-4
 
-This release 2026-3 includes:
+This release 2026-4 includes:
 
 * Manifesto of International Data Spaces
-* IDSA Rulebook 2026-3 release (see [release notes](https://github.com/International-Data-Spaces-Association/IDSA-Rulebook/releases/tag/2026-3))
-* IDS Reference Architecture Model (IDS-RAM) 2026-3 release (see [release notes](https://github.com/International-Data-Spaces-Association/IDS-RAM/releases/tag/2026-3))
+* IDSA Rulebook 2026-4 release (see [release notes](https://github.com/International-Data-Spaces-Association/IDSA-Rulebook/releases/tag/2026-4))
+* IDS Reference Architecture Model (IDS-RAM) 2026-4 release (see [release notes](https://github.com/International-Data-Spaces-Association/IDS-RAM/releases/tag/2026-4))
 * Glossary 2026-1 Release Candidate
 
 New in this release:
 
-* **IDSA Rulebook:** an annex on international perspectives on data spaces, starting with the European perspective
-* **IDS-RAM:** the architectural principles, a focus paper on value-adding services in decentralized data spaces and updated architectural patterns for the Data Space Governance Authority (DSGA) and catalogs
+* **IDSA Rulebook:** a new overview page on the purpose and audience of the Rulebook and its relationship to other IDSA documents, plus link fixes and editorial corrections
+* **IDS-RAM:** new illustrations for the Data Space Governance Authority (DSGA) and catalog chapters, explicit links from the architectural principles to the related capability articles and editorial changes
+* **Downloads:** the IDSA Rulebook and the IDS-RAM are now available as PDF files
 
 ## What you will find in the IDSA Knowledge Base
 
@@ -24,7 +25,7 @@ New in this release:
 * **Glossary of Commonly Agreed Terms:** Explore a glossary featuring standardized definitions and explanations of essential terms used across international data spaces, ensuring clarity and shared understanding for all stakeholders.
 * **Standards and technical specifications:** Standards and technical specifications serve as foundation for trusted and interoperable data spaces. We list the relevant documents based on the IDSA groundwork, including the protocol specifications [Dataspace Protocol (DSP)](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/) and [Decentralized Claims Protocol (DCP)](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/). See [Standards and specifications](standards.md) for the full list.
 
-In the **downloads** section you can find the IDSA Knowledge Base as downloadable file for offline usage.
+In the [downloads](downloads/index.md) section you can find the IDSA Rulebook, the IDS-RAM and the complete IDSA Knowledge Base as PDF files for offline use.
 
 To **get started**, we recommend reading our introduction to [What is a data space](dataspace.md).
 
