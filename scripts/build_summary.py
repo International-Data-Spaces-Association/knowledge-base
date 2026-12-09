@@ -139,8 +139,9 @@ def build_merged_summary(triplets: Dict[str, Tuple[Path, Path]]) -> str:
     # Top-level: manifesto
     lines.append("* [Manifesto of International Data Spaces](external/manifesto/manifesto.md)")
 
-    # IDSA Documents: section with its own landing page (overview of all documents)
-    lines.append("* [IDSA Documents](idsa-documents/index.md)")
+    # IDSA Documents: section starting with its landing page (overview of all documents)
+    lines.append("* IDSA Documents")
+    lines.append("    * [Overview](idsa-documents/index.md)")
     for key in ORDER:
         title = TITLE_MAP[key]
         lines.append(f"    * {title}")
