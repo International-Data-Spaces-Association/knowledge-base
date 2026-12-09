@@ -26,7 +26,7 @@ This page gives an overview of all IDSA documents in this Knowledge Base. Pick t
 
     [Read the Rulebook](../external/rulebook/README.md)
 
-- **IDS Reference Architecture Model (IDS-RAM)**
+- **IDS-RAM**
 
     ---
 
@@ -60,6 +60,8 @@ This page gives an overview of all IDSA documents in this Knowledge Base. Pick t
 
 ## How the documents fit together
 
+<div class="kb-table-full" markdown>
+
 | Level | Document | Purpose |
 | ----- | -------- | ------- |
 | Vision | [Manifesto of International Data Spaces](../external/manifesto/manifesto.md) | Defines core principles and motivation |
@@ -67,6 +69,8 @@ This page gives an overview of all IDSA documents in this Knowledge Base. Pick t
 | Thematic guidance | [Focus Papers](../external/ram/FocusPapers/README.md) | Explores evolving topics in depth |
 | Technical architecture | [IDS-RAM](../external/ram/README.md) | Enables implementations |
 | Common terms | [Glossary](../external/glossary/glossary.md) | Keeps terminology consistent across all levels |
+
+</div>
 
 The IDS-RAM explains these relationships in more detail in [Relation to other IDSA documents](../external/ram/Context/README.md).
 
