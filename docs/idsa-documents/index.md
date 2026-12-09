@@ -1,5 +1,11 @@
 # IDSA Documents
 
+!!! tip "How to use this page"
+
+    The navigation on the left lists the complete content of the IDSA Rulebook, the IDS Reference Architecture Model and the Glossary. The area on the right, "On this page", shows the sections of the page you are reading.
+
+    On phones and tablets, the navigation is in the menu: open it with the menu icon (☰) at the top left. On phones, the sections of the current page are listed there as well.
+
 The IDSA documents are the approved outcome of the IDSA Working Groups. They build on each other. The Manifesto sets the vision. The IDSA Rulebook sets the rules and requirements. The IDS Reference Architecture Model (IDS-RAM) shows how to implement them. The Glossary defines the terms used across all documents.
 
 This page gives an overview of all IDSA documents in this Knowledge Base. Pick the document that matches what you want to do, or read them in order from top to bottom.
