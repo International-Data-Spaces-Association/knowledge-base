@@ -29,8 +29,8 @@ OUT_FILE = DOCS_DIR / "SUMMARY.md"
 
 ORDER = ["rulebook", "ram", "glossary"]
 TITLE_MAP = {
-    "rulebook": "Rulebook",
-    "ram": "RAM",
+    "rulebook": "IDSA Rulebook",
+    "ram": "IDS-RAM",
     "glossary": "Glossary",
 }
 
