@@ -12,6 +12,7 @@ theme:
     - navigation.tabs
     - navigation.top
     - navigation.sections
+    - navigation.indexes
     - content.code.copy
   palette:
     primary: custom
@@ -308,6 +309,8 @@ plugins:
         'ids-knowledgebase/odrl-profile-for-ids/constraint-right-operands/on-duty-exercised.md': 'standards.md'
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - toc:
       permalink: true
       title: On this page
