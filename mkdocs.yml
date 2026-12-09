@@ -308,6 +308,8 @@ plugins:
         'ids-knowledgebase/odrl-profile-for-ids/constraint-right-operands/on-duty-exercised.md': 'standards.md'
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - toc:
       permalink: true
       title: On this page

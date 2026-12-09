@@ -34,3 +34,26 @@
   --md-primary-fg-color--light: #0099FF;
   --md-primary-fg-color--dark:  #0099FF;
 }
+
+/* Grid cards: equal-height cards keep their last line (the "Read ..." link) at the bottom */
+.md-typeset .grid.cards > ul > li {
+  display: flex;
+  flex-direction: column;
+}
+.md-typeset .grid.cards > ul > li > * {
+  margin-top: 0;        /* flex items do not collapse margins: keep only the bottom margin */
+}
+.md-typeset .grid.cards > ul > li > hr {
+  margin-top: 0;
+}
+.md-typeset .grid.cards > ul > li > :last-child {
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+/* Full-width table at body text size; wrap a table in <div class="kb-table-full" markdown> */
+.md-typeset .kb-table-full table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: 0.8rem;
+}
